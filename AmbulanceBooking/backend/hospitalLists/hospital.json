@@ -1,0 +1,150 @@
+{
+    "title": "List of hospitals in India",
+    "description": "List of notable hospitals in India categorized by chain hospitals and states.",
+    "chain_hospitals": [
+        "Apollo Hospitals",
+        "Asian Institute of Medical Sciences",
+        "Aster DM Healthcare",
+        "Billroth Hospitals",
+        "Baby Memorial Hospital",
+        "Care Hospitals",
+        "Command Hospital",
+        "Council of Christian Hospitals",
+        "Devadoss Hospital",
+        "Dr. Agarwal's Eye Hospital",
+        "Dr. Mehta's Hospitals",
+        "Dr. Mohan's Diabetes Specialities Centre",
+        "Fortis Healthcare",
+        "Gleneagles Global Hospitals",
+        "Hinduja Healthcare Limited",
+        "Kailash Group of Hospitals",
+        "Krishna Institute of Medical Sciences",
+        "L. V. Prasad Eye Institutes",
+        "LifeSpring Hospitals",
+        "Manipal Hospitals",
+        "Medanta Hospitals",
+        "Max Healthcare",
+        "Medicover Hospitals",
+        "Metro Group of Hospitals",
+        "Narayana Health",
+        "Paras Healthcare",
+        "Rainbow Hospitals",
+        "Regional Cancer Centre",
+        "Sahyadri Hospital",
+        "Shalby Hospital",
+        "Sir Jamshetjee Jeejebhoy Group of Hospitals",
+        "Sterling Hospitals",
+        "Wockhardt Hospitals",
+        "Yatharth Hospitals"
+    ],
+    "states": {
+        "Andhra Pradesh": {
+            "Anantapuram": [
+                "Sri Sathya Sai Institute of Higher Medical Sciences"
+            ],
+            "Tirupati": [
+                "Sri Venkateswara Institute of Medical Sciences (SVIMS)"
+            ],
+            "Vijayawada": [
+                "Dr. Mohan’s Diabetes Specialities Centre",
+                "Krishna Institute of Medical Sciences",
+                "L. V. Prasad Eye Institute",
+                "Manipal Hospital",
+                "Rainbow Hospital",
+                "Siddhartha Medical College"
+            ],
+            "Visakhapatnam": [
+                "Apollo Hospitals",
+                "Care Hospital",
+                "Dr. Agarwal's Eye Hospital",
+                "King George Hospital",
+                "SevenHills Hospital",
+                "Homi Bhabha Cancer Hospital & Research Centre"
+            ]
+        },
+        "Delhi": [
+            {
+                "name": "Charak Palika Hospital",
+                "type": "Public",
+                "managed_by": "New Delhi Municipal Council",
+                "location": "Moti Bagh"
+            },
+            {
+                "name": "Indraprastha Apollo Hospital",
+                "type": "Private",
+                "managed_by": "Apollo Hospitals",
+                "location": "Jasola Vihar"
+            },
+            {
+                "name": "Safdarjung Hospital",
+                "type": "Public",
+                "managed_by": "Government of India",
+                "location": "Ansari Nagar West"
+            },
+            {
+                "name": "Sir Ganga Ram Hospital",
+                "type": "Private",
+                "managed_by": "",
+                "location": "Rajinder Nagar"
+            }
+        ],
+        "Maharashtra": {
+            "Mumbai": [
+                "Kokilaben Dhirubhai Ambani Hospital",
+                "Lilavati Hospital",
+                "Tata Memorial Hospital",
+                "Jaslok Hospital",
+                "KEM Hospital",
+                "Nanavati Hospital"
+            ],
+            "Pune": [
+                "Ruby Hall Clinic",
+                "Sassoon Hospital",
+                "Jehangir Hospital",
+                "Sahyadri Hospital"
+            ],
+            "Nagpur": [
+                "All India Institute of Medical Sciences, Nagpur",
+                "Government Medical College and Hospital, Nagpur",
+                "Wockhardt Hospital"
+            ]
+        },
+        "Uttar Pradesh": {
+            "Lucknow": [
+                "King George's Medical University",
+                "Sahara Hospital",
+                "Medanta Hospital",
+                "SGPGI"
+            ],
+            "Noida": [
+                "Fortis Hospital",
+                "Jaypee Hospital",
+                "Yatharth Hospitals"
+            ],
+            "Varanasi": [
+                "Sir Sunderlal Hospital (IMS BHU)"
+            ]
+        },
+        "Tamil Nadu": {
+            "Chennai": [
+                "Apollo Hospital, Greams Road",
+                "Adyar Cancer Institute",
+                "Fortis Malar Hospital",
+                "Stanley Medical College and Hospital",
+                "Sankara Nethralaya"
+            ],
+            "Coimbatore": [
+                "Aravind Eye Hospital",
+                "PSG Institute of Medical Sciences & Research"
+            ],
+            "Vellore": [
+                "Christian Medical College & Hospital"
+            ]
+        }
+    },
+    "metadata": {
+        "source": "Wikipedia",
+        "last_updated": "11 February 2026",
+        "license": "Creative Commons Attribution-ShareAlike 4.0 License"
+    }
+}
